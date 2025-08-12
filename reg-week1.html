@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hackathon Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background:#f1f2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+       .container {
+            background-color:pink; 
+              padding: 30px 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25pxrgba(0, 0, 0, 0.3);
+            max-width: 500px;
+            width: 100%;
+        }
+
+        h2 {
+            text-align: center;
+            color: black;
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            color: black;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        textarea,
+        select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #cccccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        .gender {
+            margin-top: 10px;
+        }
+
+        input[type="radio"] {
+            margin-right: 8px;
+        }
+
+        .submit-btn {
+            background-color: #2575fc;
+            color: #ffffff;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 5px;
+            margin-top: 20px;
+            width: 100%;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .submit-btn:hover {
+            background-color: #1a5ed8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Hackathon Registration Form</h2>
+        <form action="#" method="post">
+            <label for="fullname">Full Name</label>
+            <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+
+            <label>Gender</label>
+            <div class="gender">
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="male" style="display: inline;">Male</label>
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female" style="display: inline;">Female</label>
+                <input type="radio" id="other" name="gender" value="other">
+                <label for="other" style="display: inline;">Other</label>
+            </div>
+
+            <label for="address">Address</label>
+            <textarea id="address" name="address" rows="4" placeholder="Enter your address"></textarea>
+
+            <label for="college">College</label>
+            <input type="text" id="college" name="college" placeholder="Enter your college">
+
+             <label for="teamname">Team Name</label>
+            <input type="text" id="teamname" name="teamname" placeholder="Enter your team name" required>
+                <lable for ="experience">Prevoius Hackathon Experience</lable>
+                        <button type="submit" class="submit-btn">Register</button>
+        </form>
+    </div>
+</body>
